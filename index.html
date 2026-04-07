@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Polymaths is a student club at Lycée Abou Hayane Tawhidi in Casablanca, blending science, code, nature, space, and fast project-building."
+    />
+    <title>Polymaths</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">
+        <span class="dot"></span>
+        Polymaths
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#pillars" data-nav="pillars">Pillars</a></li>
+        <li><a href="#sessions" data-nav="sessions">Sessions</a></li>
+        <li><a href="#projects" data-nav="projects">Projects</a></li>
+        <li><a href="#team" data-nav="team">Team</a></li>
+        <li><a href="#join" class="nav-cta">Join Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#pillars" class="mobile-link">Pillars</a></li>
+        <li><a href="#sessions" class="mobile-link">Sessions</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#team" class="mobile-link">Team</a></li>
+        <li><a href="#join" class="mobile-link mobile-cta">Join Us →</a></li>
+      </ul>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="bg-grid" id="bgGrid"></div>
+      <div class="hero-noise"></div>
+
+      <div class="hero-left">
+        <div class="hero-badge" data-reveal>
+          <span class="badge-dot"></span>
+          Hack Club Chapter · Casablanca, Morocco
+        </div>
+
+        <h1 class="hero-h1" data-reveal data-delay="1">
+          Science.<br />Code.<br /><em>Build it.</em>
+        </h1>
+
+        <p class="hero-sub" data-reveal data-delay="2">
+          Polymaths is a pioneering student club at Lycée Abou Hayane Tawhidi,
+          where students learn by building across science, technology,
+          environmental thinking, space, and big ideas.
+        </p>
+
+        <div class="hero-actions" data-reveal data-delay="3">
+          <a href="#join" class="btn-primary">Join Polymaths</a>
+          <a href="#about" class="btn-secondary">Explore the club →</a>
+        </div>
+
+        <div class="hero-stats" data-reveal data-delay="4">
+          <div class="stat-item">
+            <div class="stat-num" data-count="20">0</div>
+            <div class="stat-label">Active Members</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">#01</div>
+            <div class="stat-label">Project-first at school</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="4">0</div>
+            <div class="stat-label">Core Build Tracks</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-reveal data-delay="2">
+        <div class="hero-visual">
+          <div class="terminal-shell" id="terminalShell">
+            <div class="terminal" id="terminal">
+              <div class="terminal-header">
+                <div class="t-dot r"></div>
+                <div class="t-dot y"></div>
+                <div class="t-dot g"></div>
+                <div class="terminal-title">polymaths / session-log</div>
+              </div>
+              <div class="terminal-body" id="terminalBody"></div>
+            </div>
+            <div class="floating-tag tag-1">Code · Physics · Space</div>
+            <div class="floating-tag tag-2">Hack Club Chapter ✓</div>
+            <div class="floating-tag tag-3">Polymaths Hub</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <div class="marquee-item">
+          Build to Learn <span class="sep">×</span> Knowledge Swap
+          <span class="sep">×</span> Rapid Prototyping
+          <span class="sep">×</span> Hack Club
+          <span class="sep">×</span> Lightning Demos
+          <span class="sep">×</span> Space <span class="sep">×</span> Stars
+          <span class="sep">×</span> Artemis II
+          <span class="sep">×</span> Casablanca <span class="sep">×</span> Open
+          Source <span class="sep">×</span> Builder's Mindset
+          <span class="sep">×</span> Ship Fast
+          <span class="sep">×</span> Multidisciplinary
+          <span class="sep">×</span>
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          Build to Learn <span class="sep">×</span> Knowledge Swap
+          <span class="sep">×</span> Rapid Prototyping
+          <span class="sep">×</span> Hack Club
+          <span class="sep">×</span> Lightning Demos
+          <span class="sep">×</span> Space <span class="sep">×</span> Stars
+          <span class="sep">×</span> Artemis II
+          <span class="sep">×</span> Casablanca <span class="sep">×</span> Open
+          Source <span class="sep">×</span> Builder's Mindset
+          <span class="sep">×</span> Ship Fast
+          <span class="sep">×</span> Multidisciplinary
+          <span class="sep">×</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-left" data-reveal>
+        <div class="section-label">About the club</div>
+        <h2 class="section-h2">A club that<br />builds to learn</h2>
+      </div>
+
+      <div class="about-right" data-reveal data-delay="1">
+        <p class="about-text">
+          Polymaths isn't a traditional school club. It's a
+          <strong>project-first builder community inside a high school</strong>.
+          Officially registered and supported by a pedagogical sponsor at Lycée
+          Abou Hayane Tawhidi, it grew from our earlier science-club identity
+          into something broader, faster, and more hands-on.
+        </p>
+        <p class="about-text">
+          Our culture is built on one belief:
+          <strong
+            >high school students shouldn't just read about science and
+            technology — they should create it.</strong
+          >
+          That means code, experiments, environmental ideas, prototypes, and
+          shared learning sessions that turn curiosity into real output.
+        </p>
+
+        <div class="philosophy-items">
+          <div class="phil-item">
+            <div class="phil-num">01</div>
+            <div class="phil-content">
+              <div class="phil-title">Multidisciplinary by design</div>
+              <div class="phil-desc">
+                We connect coding, physics, environmental engineering,
+                mathematics, and philosophy because the most interesting
+                problems never stay in one field.
+              </div>
+            </div>
+          </div>
+          <div class="phil-item">
+            <div class="phil-num">02</div>
+            <div class="phil-content">
+              <div class="phil-title">The Knowledge Swap</div>
+              <div class="phil-desc">
+                A horizontal learning environment where members teach each
+                other. From Python to advanced mathematics, everyone is both
+                teacher and student.
+              </div>
+            </div>
+          </div>
+          <div class="phil-item">
+            <div class="phil-num">03</div>
+            <div class="phil-content">
+              <div class="phil-title">Rapid iteration</div>
+              <div class="phil-desc">
+                We move from idea to prototype quickly using modern tools, AI,
+                and collaborative sprint sessions instead of waiting for the
+                "perfect" version.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hack-badge">
+          <div class="hack-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#fff"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+              />
+            </svg>
+          </div>
+          <div class="hack-text">
+            <strong>Official Hack Club Chapter</strong>
+            <span
+              >Access to hardware grants, international resources, and a
+              worldwide community of teenage builders.</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILLARS -->
+    <section id="pillars">
+      <div class="pillars-header" data-reveal>
+        <div>
+          <div class="section-label">Core pillars</div>
+          <h2 class="section-h2">What drives us<br />forward</h2>
+        </div>
+        <p class="pillars-intro">
+          Three directions keep Polymaths grounded: build useful things, stay
+          connected to a wider community, and keep learning across science,
+          code, and nature.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card" data-num="1" data-reveal data-delay="0">
+          <div class="pillar-icon red">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#d63c1f"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <div class="pillar-title">Code as a medium</div>
+          <p class="pillar-desc">
+            Programming is one of our main tools, not our only identity. We use
+            code to model ideas, automate tasks, visualize science, and make
+            useful prototypes real.
+          </p>
+        </div>
+
+        <div class="pillar-card" data-num="2" data-reveal data-delay="1">
+          <div class="pillar-icon blue">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#1a5cff"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+          </div>
+          <div class="pillar-title">Global builder network</div>
+          <p class="pillar-desc">
+            As part of Hack Club, we're connected to thousands of teenage makers
+            worldwide. Hardware grants, online resources, and cross-club
+            collaboration help us build bigger than what a normal school club
+            could do alone.
+          </p>
+        </div>
+
+        <div class="pillar-card" data-num="3" data-reveal data-delay="2">
+          <div class="pillar-icon green">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#00b87a"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <div class="pillar-title">Peer-led mastery</div>
+          <p class="pillar-desc">
+            Knowledge flows sideways, member to member. One day you're learning
+            Python, physics, math, or design from a teammate; the next day
+            you're the one teaching.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SESSIONS -->
+    <section id="sessions">
+      <div class="section-label">How we meet</div>
+      <h2 class="section-h2 sessions-title">
+        Every session<br />ships something
+      </h2>
+
+      <div class="sessions-layout">
+        <div class="sessions-left" data-reveal>
+          <p class="session-desc">
+            Our meetings feel more like sprint rooms than lectures. Members show
+            up to build, debug, test ideas, and share progress in a fast,
+            collaborative rhythm.
+          </p>
+          <a href="#join" class="btn-primary">Join the next sprint →</a>
+          <div class="session-schedule">
+            <div class="schedule-label">Typical flow</div>
+            <div class="schedule-time">After-school build sprints</div>
+            <div class="schedule-room">
+              Lightning demos, build time, debugging, and knowledge swaps
+            </div>
+          </div>
+        </div>
+
+        <div class="sessions-list" data-reveal data-delay="1">
+          <div class="session-item">
+            <div class="session-tag">Format 01</div>
+            <div class="session-body">
+              <div class="session-title">Lightning Demos</div>
+              <div class="session-sub">
+                3-minute showcases of member-built projects. Ship it, then show
+                it.
+              </div>
+            </div>
+            <div class="session-arrow">→</div>
+          </div>
+          <div class="session-item">
+            <div class="session-tag">Format 02</div>
+            <div class="session-body">
+              <div class="session-title">Build Sessions</div>
+              <div class="session-sub">
+                Dedicated hands-on creation time for experiments, prototypes,
+                code, and messy first versions that get better fast.
+              </div>
+            </div>
+            <div class="session-arrow">→</div>
+          </div>
+          <div class="session-item">
+            <div class="session-tag">Format 03</div>
+            <div class="session-body">
+              <div class="session-title">Knowledge Swap</div>
+              <div class="session-sub">
+                One member teaches, everyone learns. From calculus to CSS —
+                skills travel horizontally.
+              </div>
+            </div>
+            <div class="session-arrow">→</div>
+          </div>
+          <div class="session-item">
+            <div class="session-tag">Format 04</div>
+            <div class="session-body">
+              <div class="session-title">Sprint Planning</div>
+              <div class="session-sub">
+                Pick a problem, define scope, assign roles, and decide what can
+                actually be built in the next short cycle.
+              </div>
+            </div>
+            <div class="session-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="projects-header" data-reveal>
+        <div>
+          <div class="section-label">What we explore</div>
+          <h2 class="section-h2">The ideas that<br />bring us together</h2>
+        </div>
+        <p class="pillars-intro">
+          We are still at the beginning, so this is less a portfolio and more a
+          map of the directions we want to grow into together, including the
+          things above us as much as the things around us.
+        </p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card featured" data-reveal>
+          <div class="project-dot live"></div>
+          <div class="project-status">Our foundation</div>
+          <div class="project-name">Build-first club culture</div>
+          <p class="project-desc">
+            Polymaths is about learning through action: small experiments,
+            shared demos, first prototypes, and a mindset that rewards making
+            things instead of waiting to be fully ready.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Sprints</span
+            ><span class="stack-tag">Demos</span
+            ><span class="stack-tag">Iteration</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal data-delay="1">
+          <div class="project-dot wip"></div>
+          <div class="project-status">Direction 01</div>
+          <div class="project-name">Science</div>
+          <p class="project-desc">
+            Experiments, physics ideas, mathematical thinking, and hands-on
+            exploration that turns class knowledge into something active and
+            creative.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Physics</span
+            ><span class="stack-tag">Math</span
+            ><span class="stack-tag">Experiments</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal data-delay="2">
+          <div class="project-dot wip"></div>
+          <div class="project-status">Direction 02</div>
+          <div class="project-name">Code</div>
+          <p class="project-desc">
+            Websites, Python tools, automation, AI-assisted building, and all
+            the digital skills that help students move quickly from idea to
+            prototype.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Web</span
+            ><span class="stack-tag">Python</span
+            ><span class="stack-tag">AI Tools</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal data-delay="3">
+          <div class="project-dot idea"></div>
+          <div class="project-status">Direction 03</div>
+          <div class="project-name">Nature</div>
+          <p class="project-desc">
+            Environmental thinking, sustainability, observation, and future
+            eco-tech ideas that connect innovation with responsibility.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Ecology</span
+            ><span class="stack-tag">Sustainability</span
+            ><span class="stack-tag">Eco-tech</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal data-delay="4">
+          <div class="project-dot idea"></div>
+          <div class="project-status">Direction 04</div>
+          <div class="project-name">Space</div>
+          <p class="project-desc">
+            Space curiosity is part of the club too: the Moon, stars, rockets,
+            astronomy, and missions like Artemis II that make science feel huge
+            and alive.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Astronomy</span
+            ><span class="stack-tag">Moon</span
+            ><span class="stack-tag">Artemis</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team">
+      <div class="team-header" data-reveal>
+        <div class="section-label">The builders</div>
+        <h2 class="section-h2">Executive board</h2>
+        <p class="team-intro">
+          Polymaths is led by a small board and powered by a growing group of
+          student builders who learn, organize, and create together.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="member-card" data-reveal data-delay="0">
+          <div class="member-head">
+            <div class="member-avatar" style="--hue: 350">P</div>
+            <div class="member-meta">
+              <div class="member-name">Aymane Berhoua</div>
+              <div class="member-role">President</div>
+            </div>
+          </div>
+          <p class="member-blurb">
+            Shapes the club's vision and keeps the energy focused on building.
+          </p>
+        </div>
+        <div class="member-card" data-reveal data-delay="1">
+          <div class="member-head">
+            <div class="member-avatar" style="--hue: 210">V</div>
+            <div class="member-meta">
+              <div class="member-name">Hiba Oujabor</div>
+              <div class="member-role">Vice President</div>
+            </div>
+          </div>
+          <p class="member-blurb">
+            Helps run operations, structure sessions, and keep momentum moving.
+          </p>
+        </div>
+        <div class="member-card" data-reveal data-delay="2">
+          <div class="member-head">
+            <div class="member-avatar" style="--hue: 150">S</div>
+            <div class="member-meta">
+              <div class="member-name">Hafsa Ouachi</div>
+              <div class="member-role">Secretary</div>
+            </div>
+          </div>
+          <p class="member-blurb">
+            Keeps the club organized through coordination, notes, and follow-up.
+          </p>
+        </div>
+        <div class="member-card" data-reveal data-delay="3">
+          <div class="member-head">
+            <div class="member-avatar" style="--hue: 40">T</div>
+            <div class="member-meta">
+              <div class="member-name">Fatiha Al-Mouden</div>
+              <div class="member-role">Treasurer</div>
+            </div>
+          </div>
+          <p class="member-blurb">
+            Supports the club's planning and helps make resources count.
+          </p>
+        </div>
+        <div class="member-card member-join" data-reveal data-delay="4">
+          <div class="member-head member-head-compact">
+            <div class="member-plus">+16</div>
+            <div class="member-meta">
+              <div class="member-name">Active Members</div>
+              <div class="member-role">And growing</div>
+            </div>
+          </div>
+          <p class="member-blurb">
+            Designers, coders, curious scientists, and students who want to
+            build things together.
+          </p>
+          <a href="#join" class="join-link">Join the team →</a>
+        </div>
+        <div class="member-card team-support-card" data-reveal data-delay="5">
+          <div class="team-support-label">Pedagogical sponsor</div>
+          <div class="team-support-name">Prof. ATTIOUI Mehdi</div>
+          <p class="team-support-text">
+            Supervising teacher supporting the club's formal structure and
+            growth at Lycée Abou Hayane Tawhidi.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join">
+      <div class="join-inner" data-reveal>
+        <div class="section-label centered">Open applications</div>
+        <h2 class="join-h2">
+          Ready to<br /><em>learn by building</em><br />for real?
+        </h2>
+        <p class="join-sub">
+          Polymaths is for curious students who want to experiment, code,
+          design, think, teach, and build. You do not need to be an expert to
+          join, only ready to contribute and keep learning.
+        </p>
+        <div class="join-actions">
+          <a
+            href="https://leaders.hackclub.com/join/TVSIWB"
+            target="_blank"
+            rel="noopener"
+            class="btn-primary btn-lg"
+            >Join via Hack Club</a
+          >
+          <a
+            href="https://chat.whatsapp.com/GPHaXRF8ujzDybGBqsgXtB"
+            target="_blank"
+            rel="noopener"
+            class="btn-secondary"
+            >Join WhatsApp →</a
+          >
+        </div>
+        <div class="join-school">
+          Lycée Abou Hayane Tawhidi · Casablanca, Morocco · Hack Club Chapter
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="dot"></span>Polymaths</div>
+          <div class="footer-tagline">Science · Code · Nature · Builders</div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <div class="footer-col-title">Navigate</div>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#pillars">Pillars</a></li>
+              <li><a href="#sessions">Sessions</a></li>
+              <li><a href="#projects">Projects</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Connect</div>
+            <ul>
+              <li>
+                <a href="https://hackclub.com" target="_blank" rel="noopener"
+                  >Hack Club</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://discord.gg/M7cN2WmqGN"
+                  target="_blank"
+                  rel="noopener"
+                  >Discord</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://chat.whatsapp.com/GPHaXRF8ujzDybGBqsgXtB"
+                  target="_blank"
+                  rel="noopener"
+                  >WhatsApp</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://leaders.hackclub.com/join/TVSIWB"
+                  target="_blank"
+                  rel="noopener"
+                  >Join the club</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Polymaths Club © 2026 · Lycée Abou Hayane Tawhidi</div>
+        <div>Casablanca, Morocco</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
